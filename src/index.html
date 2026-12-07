@@ -1,0 +1,509 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>WaroengBabeh</title>
+    <link rel="icon" type="image/png" sizes="256x256" href="./assets/favicon.png" />
+    <link href="./output.css" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css" />
+  </head>
+  <body class="min-h-screen bg-[#fbfaf5] text-[#16372f]">
+    <!-- HEADER SECTION -->
+    <header class="relative z-40 border-b border-[#e5e9e1] bg-gradient-to-r from-[#fdfcf8] via-[#f7faf4] to-[#eef5eb] md:sticky md:top-0 md:z-50">
+      <div class="relative mx-auto flex h-[76px] max-w-[1180px] items-center justify-between px-5 lg:px-8">
+        <a href="#" aria-label="Lembur Rasa - Beranda" class="flex shrink-0 items-center gap-2">
+          <span class="flex h-9 w-9 items-center justify-center rounded-full bg-[#075a3e] text-white">
+            <i class="fa-solid fa-leaf text-base"></i>
+          </span>
+          <span class="flex flex-col">
+            <span class="font-serif text-[17px] font-bold leading-tight text-[#173d30]">Lembur Rasa</span>
+            <span class="text-[10px] leading-tight text-[#587267]">Kuliner Asli Sunda</span>
+          </span>
+        </a>
+
+        <nav aria-label="Navigasi utama" class="hidden items-center gap-10 md:flex">
+          <a href="#" class="font-serif text-[15px] font-semibold text-[#16372f] transition hover:text-[#5e9f78]">Beranda</a>
+          <a href="#katalog" class="font-serif text-[15px] font-semibold text-[#16372f] transition hover:text-[#5e9f78]">Katalog Produk</a>
+        </nav>
+
+        <a href="https://wa.me/6281234567890" class="hidden h-10 items-center gap-2 rounded-full bg-[#2d8057] px-4 text-sm font-bold text-white shadow-sm transition hover:bg-[#246948] md:flex">
+          <i class="fa-brands fa-whatsapp text-base"></i>
+          <span>Pesan WA</span>
+        </a>
+
+        <button id="mobileMenuButton" type="button" aria-label="Buka menu navigasi" aria-expanded="false" aria-controls="mobileMenu" class="flex h-10 w-10 items-center justify-center rounded-full border border-[#dce7dc] text-[#173d30] transition hover:bg-[#edf5eb] md:hidden">
+          <i id="mobileMenuIcon" class="fa-solid fa-bars text-lg"></i>
+        </button>
+
+        <nav id="mobileMenu" aria-label="Navigasi mobile" class="absolute top-full right-5 left-5 z-50 hidden flex flex-col gap-1 rounded-b-2xl border border-t-0 border-[#e1e8df] bg-[#fbfcf8] p-3 shadow-[0_14px_30px_rgba(27,58,42,.14)] md:hidden">
+          <a href="#" class="rounded-xl px-4 py-3 font-serif text-sm font-semibold text-[#173d30] transition hover:bg-[#edf5eb]">Beranda</a>
+          <a href="#katalog" class="rounded-xl px-4 py-3 font-serif text-sm font-semibold text-[#173d30] transition hover:bg-[#edf5eb]">Katalog Produk</a>
+          <a href="https://wa.me/6281234567890" class="mt-2 flex items-center justify-center gap-2 rounded-xl bg-[#2d8057] px-4 py-3 text-sm font-bold text-white transition hover:bg-[#246948]">
+            <i class="fa-brands fa-whatsapp"></i>
+            Pesan via WhatsApp
+          </a>
+        </nav>
+      </div>
+    </header>
+
+    <!-- HERO SECTION -->
+    <main>
+      <section class="bg-gradient-to-br from-[#eef4ec] via-[#f5f6ef] to-[#e6efe5]">
+        <div class="mx-auto max-w-[1180px] px-5 py-10 lg:px-8 lg:py-16">
+          <div class="grid items-center gap-10 lg:grid-cols-[1.04fr_.96fr] lg:gap-12">
+          <div class="max-w-[590px]">
+            <div class="mb-5 inline-flex items-center gap-2 rounded-full border border-[#bfdbbf] bg-[#eef7e8] px-3 py-1.5 text-xs font-bold text-[#4e8359]">
+              <i class="fa-solid fa-leaf text-[10px]"></i>
+              <span>100% Bahan Pilihan dari Tanah Priangan</span>
+            </div>
+
+            <h1 class="max-w-[560px] text-[44px] leading-[1.12] font-semibold tracking-[-0.035em] text-[#173d30] sm:text-[52px] lg:text-[58px]">
+              Rasa Sunda Autentik,<br />Segar dari Lembur
+            </h1>
+
+            <p class="mt-5 max-w-[560px] text-[15px] leading-7 text-[#527067] sm:text-base">
+              Nikmati jajanan, sambal rumahan, dan minuman rempah khas Sunda yang dibuat segar setiap hari tanpa pengawet. Pesan mudah melalui WhatsApp dan kami siap mengirimkan ke seluruh Indonesia.
+            </p>
+
+            <div class="mt-7 flex flex-col gap-3 sm:flex-row">
+              <a href="#katalog" class="inline-flex h-11 items-center justify-center gap-2 rounded-lg bg-[#2d8057] px-5 text-sm font-bold text-white shadow-[0_8px_18px_rgba(45,128,87,.18)] transition hover:-translate-y-0.5 hover:bg-[#246948]">
+                Jelajahi Katalog
+                <i class="fa-solid fa-arrow-right text-xs"></i>
+              </a>
+              <a href="https://wa.me/6281234567890" class="inline-flex h-11 items-center justify-center rounded-lg border border-[#a9c8ad] bg-transparent px-5 text-sm font-bold text-[#39735a] transition hover:bg-[#eef7e8]">
+                Tanya Paket Oleh-Oleh
+              </a>
+            </div>
+
+            <div class="mt-9 grid grid-cols-3 border-t border-[#dce5d7] pt-5">
+              <div>
+                <strong class="block text-lg font-black text-[#173d30]">100%</strong>
+                <span class="mt-0.5 block text-xs text-[#587267]">Bahan Alami</span>
+              </div>
+              <div class="border-l border-[#dce5d7] pl-6">
+                <strong class="block text-lg font-black text-[#173d30]">4.9/5</strong>
+                <span class="mt-0.5 block text-xs text-[#587267]">Nilai Pembeli</span>
+              </div>
+              <div class="border-l border-[#dce5d7] pl-6">
+                <strong class="block text-lg font-black text-[#173d30]">Harian</strong>
+                <span class="mt-0.5 block text-xs text-[#587267]">Selalu Segar</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="relative">
+            <div class="overflow-hidden rounded-[22px] border-[8px] border-white bg-white shadow-[0_18px_45px_rgba(38,78,62,.16)]">
+              <img src="assets/hero-food.jpg" alt="Jajanan dan sambal khas Sunda" class="h-[330px] w-full object-cover sm:h-[390px] lg:h-[430px]" />
+            </div>
+
+            <div class="absolute right-4 bottom-4 left-4 flex items-center justify-between rounded-xl bg-white/95 px-4 py-3 shadow-[0_8px_24px_rgba(35,56,48,.16)] backdrop-blur-sm">
+              <div class="flex items-center gap-2 text-xs font-bold text-[#173d30]">
+                <i class="fa-solid fa-circle-check text-[#d47b35]"></i>
+                <span>Dibuat segar di Bandung &amp; higienis</span>
+              </div>
+              <a href="#katalog" class="hidden text-xs font-bold text-[#39735a] sm:block">SEJAK 2019 <i class="fa-solid fa-arrow-right ml-1"></i></a>
+            </div>
+          </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="katalog" class="scroll-mt-20 border-t border-[#e1e8df] bg-gradient-to-b from-[#fbfcf8] via-[#f2f7ef] to-[#eaf2e9]">
+        <div class="mx-auto max-w-[1180px] px-5 py-12 lg:px-8 lg:py-16">
+        <div class="mb-6">
+          <h2 class="font-serif text-2xl font-bold tracking-tight text-[#173d30]">Katalog Produk Pilihan</h2>
+          <p class="mt-1 max-w-[680px] text-xs leading-5 text-[#587267]">
+            Temukan jajanan, rempah, sambal, dan minuman khas Priangan yang diproses tradisional untuk seluruh keluarga.
+          </p>
+        </div>
+
+        <div class="mb-5 flex flex-col gap-3 lg:flex-row lg:items-center lg:justify-between">
+          <div id="categoryFilters" class="flex flex-wrap gap-2" aria-label="Filter kategori produk">
+            <button type="button" data-category="all" class="category-filter rounded-md bg-[#2d8057] px-3 py-2 text-[11px] font-bold text-white">Semua Menu</button>
+            <button type="button" data-category="cemilan" class="category-filter rounded-md bg-[#edf3ed] px-3 py-2 text-[11px] font-bold text-[#425e52] transition hover:bg-[#dfeadf]">Camilan/Ring</button>
+            <button type="button" data-category="jajanan" class="category-filter rounded-md bg-[#edf3ed] px-3 py-2 text-[11px] font-bold text-[#425e52] transition hover:bg-[#dfeadf]">Jajanan Basah</button>
+            <button type="button" data-category="sambal" class="category-filter rounded-md bg-[#edf3ed] px-3 py-2 text-[11px] font-bold text-[#425e52] transition hover:bg-[#dfeadf]">Sambal &amp; Bumbu</button>
+            <button type="button" data-category="minuman" class="category-filter rounded-md bg-[#edf3ed] px-3 py-2 text-[11px] font-bold text-[#425e52] transition hover:bg-[#dfeadf]">Minuman Segar</button>
+          </div>
+
+          <div class="flex items-center rounded-md border border-[#dfe5dc] bg-white p-1">
+            <label for="productSearch" class="sr-only">Cari produk</label>
+            <i class="fa-solid fa-magnifying-glass px-2 text-[10px] text-[#6b7f75]"></i>
+            <input id="productSearch" type="search" placeholder="Cari produk, penyaji, sambal..." class="h-8 w-full min-w-[220px] border-0 bg-transparent px-1 text-xs outline-none lg:w-[230px]" />
+            <button type="button" class="rounded bg-[#2d8057] px-3 py-2 text-[10px] font-bold text-white">Cari</button>
+          </div>
+        </div>
+
+        <div id="productGrid" class="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+          <article data-category="cemilan" data-name="Seblak Kering Daun Jeruk" data-size="100g" data-price="22000" data-description="Seblak kering renyah dengan perpaduan rasa gurih, pedas, dan aroma daun jeruk yang segar. Cocok dinikmati sebagai camilan atau teman bersantai." data-composition="Kerupuk, cabai, kencur, bawang putih, dan daun jeruk." data-shelf-life="Hingga 2 bulan dalam kemasan tertutup." data-variants="Original Daun Jeruk|Pedas Cikruh" class="product-card cursor-pointer overflow-hidden rounded-xl border border-[#e7e9e2] bg-white shadow-[0_8px_22px_rgba(58,79,68,.06)] transition hover:-translate-y-1 hover:shadow-lg" tabindex="0" aria-label="Lihat detail Seblak Kering Daun Jeruk">
+            <div class="relative h-[180px] overflow-hidden">
+              <img src="assets/product-1.jpg" alt="Seblak Kering Daun Jeruk" class="h-full w-full object-cover transition duration-500 hover:scale-105" />
+              <span class="absolute left-3 top-3 rounded-full bg-[#d46f36] px-2.5 py-1 text-[9px] font-bold text-white">Best Seller</span>
+            </div>
+            <div class="p-4">
+              <div class="mb-2 flex items-start justify-between gap-3">
+                <span class="text-[10px] font-medium text-[#6d8178]">Camilan Kering</span>
+                <span class="text-[10px] text-[#7b8b84]">100g</span>
+              </div>
+              <h3 class="font-serif text-base font-bold text-[#173d30]">Seblak Kering Daun Jeruk</h3>
+              <p class="mt-2 min-h-[38px] text-[11px] leading-[1.7] text-[#687c73]">Keripik seblak rempah yang gurih dan pedas, cocok untuk pengemang.</p>
+              <div class="mt-4 flex items-center justify-between">
+                <strong class="text-sm font-black text-[#b94f24]">Rp 22.000</strong>
+                <div class="flex items-center gap-2">
+                  <button type="button" class="text-[10px] font-bold text-[#39735a]">Detail</button>
+                  <button type="button" class="rounded-md bg-[#2d8057] px-3 py-2 text-[10px] font-bold text-white"><i class="fa-solid fa-cart-shopping mr-1"></i>Beli</button>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article data-category="jajanan" data-name="Penyaram Bandung Bakar" data-size="250g" data-price="28000" data-description="Kue tradisional Bandung dengan bagian luar yang lembut dan rasa manis yang pas. Dibuat segar, lalu dipanggang untuk menghadirkan aroma yang khas." data-composition="Tepung beras, gula aren, santan, dan sedikit garam." data-shelf-life="Nikmati dalam 2 hari agar tetap lembut." data-variants="Original|Pandan" class="product-card cursor-pointer overflow-hidden rounded-xl border border-[#e7e9e2] bg-white shadow-[0_8px_22px_rgba(58,79,68,.06)] transition hover:-translate-y-1 hover:shadow-lg" tabindex="0" aria-label="Lihat detail Penyaram Bandung Bakar">
+            <div class="relative h-[180px] overflow-hidden">
+              <img src="assets/product-2.jpg" alt="Penyaram Bandung Bakar" class="h-full w-full object-cover transition duration-500 hover:scale-105" />
+              <span class="absolute left-3 top-3 rounded-full bg-[#d46f36] px-2.5 py-1 text-[9px] font-bold text-white">Favorit</span>
+            </div>
+            <div class="p-4">
+              <div class="mb-2 flex items-start justify-between gap-3"><span class="text-[10px] font-medium text-[#6d8178]">Kue Tradisional</span><span class="text-[10px] text-[#7b8b84]">250g</span></div>
+              <h3 class="font-serif text-base font-bold text-[#173d30]">Penyaram Bandung Bakar</h3>
+              <p class="mt-2 min-h-[38px] text-[11px] leading-[1.7] text-[#687c73]">Penyaram teh manis dengan tekstur empuk, dipanggang dengan arang.</p>
+              <div class="mt-4 flex items-center justify-between">
+                <strong class="text-sm font-black text-[#b94f24]">Rp 28.000</strong>
+                <div class="flex items-center gap-2"><button type="button" class="text-[10px] font-bold text-[#39735a]">Detail</button><button type="button" class="rounded-md bg-[#2d8057] px-3 py-2 text-[10px] font-bold text-white"><i class="fa-solid fa-cart-shopping mr-1"></i>Beli</button></div>
+              </div>
+            </div>
+          </article>
+
+          <article data-category="sambal" data-name="Sambal Goreng Teri Medan" data-size="150g" data-price="32000" data-description="Sambal rumahan dengan teri Medan yang gurih, dimasak bersama bumbu pilihan hingga kaya rasa. Praktis sebagai pelengkap hidangan sehari-hari." data-composition="Teri Medan, cabai, bawang merah, bawang putih, dan rempah pilihan." data-shelf-life="Hingga 1 bulan dalam lemari pendingin setelah dibuka." data-variants="Sedang|Pedas" class="product-card cursor-pointer overflow-hidden rounded-xl border border-[#e7e9e2] bg-white shadow-[0_8px_22px_rgba(58,79,68,.06)] transition hover:-translate-y-1 hover:shadow-lg" tabindex="0" aria-label="Lihat detail Sambal Goreng Teri Medan">
+            <div class="relative h-[180px] overflow-hidden">
+              <img src="assets/product-3.jpg" alt="Sambal Goreng Teri Medan" class="h-full w-full object-cover transition duration-500 hover:scale-105" />
+              <span class="absolute left-3 top-3 rounded-full bg-[#d46f36] px-2.5 py-1 text-[9px] font-bold text-white">Paling Diminati</span>
+            </div>
+            <div class="p-4">
+              <div class="mb-2 flex items-start justify-between gap-3"><span class="text-[10px] font-medium text-[#6d8178]">Sambal &amp; Bumbu</span><span class="text-[10px] text-[#7b8b84]">150g</span></div>
+              <h3 class="font-serif text-base font-bold text-[#173d30]">Sambal Goreng Teri Medan</h3>
+              <p class="mt-2 min-h-[38px] text-[11px] leading-[1.7] text-[#687c73]">Sambal cabai goreng dengan teri berkualitas, siap menemani makan kapan saja.</p>
+              <div class="mt-4 flex items-center justify-between">
+                <strong class="text-sm font-black text-[#b94f24]">Rp 32.000</strong>
+                <div class="flex items-center gap-2"><button type="button" class="text-[10px] font-bold text-[#39735a]">Detail</button><button type="button" class="rounded-md bg-[#2d8057] px-3 py-2 text-[10px] font-bold text-white"><i class="fa-solid fa-cart-shopping mr-1"></i>Beli</button></div>
+              </div>
+            </div>
+          </article>
+
+          <article data-category="jajanan" data-name="Basreng Pedas Cikur" data-size="200g" data-price="20000" data-description="Irisan bakso ikan tenggiri yang digoreng dua kali agar renyah tahan lama, kemudian dibalut bumbu cikur basah yang medok dengan aroma kencur dan daun jeruk yang menyegarkan." data-composition="Bakso ikan tenggiri, cabai merah giling, kencur, daun jeruk, bawang putih, dan bumbu pilihan." data-shelf-life="Hingga 2 bulan dalam kemasan tertutup." data-variants="Original Daun Jeruk|Pedas Cikruh" class="product-card cursor-pointer overflow-hidden rounded-xl border border-[#e7e9e2] bg-white shadow-[0_8px_22px_rgba(58,79,68,.06)] transition hover:-translate-y-1 hover:shadow-lg" tabindex="0" aria-label="Lihat detail Basreng Pedas Cikur">
+            <div class="relative h-[180px] overflow-hidden">
+              <img src="assets/product-4.jpg" alt="Basreng Pedas Cikur" class="h-full w-full object-cover transition duration-500 hover:scale-105" />
+              <span class="absolute left-3 top-3 rounded-full bg-[#d46f36] px-2.5 py-1 text-[9px] font-bold text-white">Hemat</span>
+            </div>
+            <div class="p-4">
+              <div class="mb-2 flex items-start justify-between gap-3"><span class="text-[10px] font-medium text-[#6d8178]">Camilan Rasa</span><span class="text-[10px] text-[#7b8b84]">200g</span></div>
+              <h3 class="font-serif text-base font-bold text-[#173d30]">Basreng Pedas Cikur</h3>
+              <p class="mt-2 min-h-[38px] text-[11px] leading-[1.7] text-[#687c73]">Basreng gurih kering dengan citarasa khas cikur dan rasa pedas ringan.</p>
+              <div class="mt-4 flex items-center justify-between">
+                <strong class="text-sm font-black text-[#b94f24]">Rp 20.000</strong>
+                <div class="flex items-center gap-2"><button type="button" class="text-[10px] font-bold text-[#39735a]">Detail</button><button type="button" class="rounded-md bg-[#2d8057] px-3 py-2 text-[10px] font-bold text-white"><i class="fa-solid fa-cart-shopping mr-1"></i>Beli</button></div>
+              </div>
+            </div>
+          </article>
+
+          <article data-category="jajanan" data-name="Surabi Oncom Kinca Aren" data-size="2 pcs" data-price="25000" data-description="Surabi lembut dengan dua pilihan rasa khas: oncom gurih berbumbu dan kinca gula aren yang manis legit. Pas untuk teman minum teh atau camilan keluarga." data-composition="Tepung beras, santan, oncom, gula aren, dan kelapa." data-shelf-life="Sebaiknya dinikmati pada hari yang sama." data-variants="Oncom|Kinca Aren" class="product-card cursor-pointer overflow-hidden rounded-xl border border-[#e7e9e2] bg-white shadow-[0_8px_22px_rgba(58,79,68,.06)] transition hover:-translate-y-1 hover:shadow-lg" tabindex="0" aria-label="Lihat detail Surabi Oncom Kinca Aren">
+            <div class="relative h-[180px] overflow-hidden">
+              <img src="assets/product-5.jpg" alt="Surabi Oncom Kinca Aren" class="h-full w-full object-cover transition duration-500 hover:scale-105" />
+              <span class="absolute left-3 top-3 rounded-full bg-[#d46f36] px-2.5 py-1 text-[9px] font-bold text-white">Favorite</span>
+            </div>
+            <div class="p-4">
+              <div class="mb-2 flex items-start justify-between gap-3"><span class="text-[10px] font-medium text-[#6d8178]">Jajanan Basah</span><span class="text-[10px] text-[#7b8b84]">2pcs</span></div>
+              <h3 class="font-serif text-base font-bold text-[#173d30]">Surabi Oncom &amp; Kinca Aren</h3>
+              <p class="mt-2 min-h-[38px] text-[11px] leading-[1.7] text-[#687c73]">Paket surabi lembut dengan oncom pedas gurih dan kinca manis legit.</p>
+              <div class="mt-4 flex items-center justify-between">
+                <strong class="text-sm font-black text-[#b94f24]">Rp 25.000</strong>
+                <div class="flex items-center gap-2"><button type="button" class="text-[10px] font-bold text-[#39735a]">Detail</button><button type="button" class="rounded-md bg-[#2d8057] px-3 py-2 text-[10px] font-bold text-white"><i class="fa-solid fa-cart-shopping mr-1"></i>Beli</button></div>
+              </div>
+            </div>
+          </article>
+
+          <article data-category="minuman" data-name="Bandrek dan Bajigur Rempah" data-size="6 sachet" data-price="40000" data-description="Minuman tradisional khas Sunda yang menghangatkan, dengan aroma rempah yang nyaman. Seduh praktis kapan saja untuk menemani waktu santai." data-composition="Jahe, gula aren, kayu manis, serai, dan rempah pilihan." data-shelf-life="Simpan di tempat sejuk dan kering; baik dikonsumsi sebelum tanggal pada kemasan." data-variants="Bandrek|Bajigur" class="product-card cursor-pointer overflow-hidden rounded-xl border border-[#e7e9e2] bg-white shadow-[0_8px_22px_rgba(58,79,68,.06)] transition hover:-translate-y-1 hover:shadow-lg" tabindex="0" aria-label="Lihat detail Bandrek dan Bajigur Rempah">
+            <div class="relative h-[180px] overflow-hidden">
+              <img src="assets/product-6.jpg" alt="Bandrek dan Bajigur Rempah" class="h-full w-full object-cover transition duration-500 hover:scale-105" />
+              <span class="absolute left-3 top-3 rounded-full bg-[#d46f36] px-2.5 py-1 text-[9px] font-bold text-white">Alami</span>
+            </div>
+            <div class="p-4">
+              <div class="mb-2 flex items-start justify-between gap-3"><span class="text-[10px] font-medium text-[#6d8178]">Minuman Segar</span><span class="text-[10px] text-[#7b8b84]">6 Sachet</span></div>
+              <h3 class="font-serif text-base font-bold text-[#173d30]">Bandrek &amp; Bajigur Rempah</h3>
+              <p class="mt-2 min-h-[38px] text-[11px] leading-[1.7] text-[#687c73]">Minuman tradisional penghangat tubuh dari jahe, gula aren, dan rempah pilihan.</p>
+              <div class="mt-4 flex items-center justify-between">
+                <strong class="text-sm font-black text-[#b94f24]">Rp 40.000</strong>
+                <div class="flex items-center gap-2"><button type="button" class="text-[10px] font-bold text-[#39735a]">Detail</button><button type="button" class="rounded-md bg-[#2d8057] px-3 py-2 text-[10px] font-bold text-white"><i class="fa-solid fa-cart-shopping mr-1"></i>Beli</button></div>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <p id="emptyState" class="hidden rounded-lg border border-dashed border-[#cbd9ce] py-10 text-center text-sm text-[#687c73]">Produk tidak ditemukan.</p>
+        </div>
+      </section>
+
+      <dialog id="productDialog" aria-labelledby="detailTitle" class="m-auto w-[min(94vw,900px)] max-h-[92vh] overflow-hidden rounded-3xl p-0 text-[#173d30] shadow-2xl backdrop:bg-[#14251d]/60">
+        <div class="grid max-h-[92vh] overflow-y-auto bg-white sm:grid-cols-[.9fr_1.1fr]">
+          <div class="relative min-h-[220px] overflow-hidden bg-[#edf2eb] sm:min-h-[560px]">
+            <img id="detailImage" src="" alt="" class="absolute inset-0 h-full w-full object-cover" />
+            <span id="detailBadge" class="absolute left-5 top-5 rounded-full bg-[#a6420a] px-3 py-1.5 text-xs font-bold text-white"></span>
+          </div>
+
+          <div class="flex min-h-[520px] flex-col">
+            <div class="flex items-start justify-between border-b border-[#e8ece6] px-5 py-5 sm:px-7">
+              <div>
+                <p class="mb-2 flex items-center gap-2 text-xs font-semibold text-[#61806c]">
+                  <span id="detailCategory"></span>
+                  <span class="text-[#b3c1b6]">&bull;</span>
+                  <span id="detailSize"></span>
+                </p>
+                <h2 id="detailTitle" class="font-serif text-2xl font-bold text-[#202b24]"></h2>
+              </div>
+              <button id="closeProductDialog" type="button" aria-label="Tutup detail produk" class="ml-3 flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-[#eef1ec] text-lg text-[#29382f] transition hover:bg-[#dfe8df]">
+                <i class="fa-solid fa-xmark"></i>
+              </button>
+            </div>
+
+            <div class="flex-1 px-5 py-5 sm:px-7">
+              <div class="mb-4 flex items-center justify-between gap-3">
+                <strong id="detailPrice" class="text-xl font-black text-[#236342]"></strong>
+                <span class="text-xs font-semibold text-[#558064]"><i class="fa-regular fa-circle-check mr-1"></i>Tersedia Hari Ini</span>
+              </div>
+              <p id="detailDescription" class="text-sm leading-6 text-[#58675d]"></p>
+
+              <div class="mt-5 space-y-2 rounded-2xl bg-[#f1f4ef] p-4 text-sm leading-6 text-[#35463a]">
+                <p><i class="fa-solid fa-leaf mr-2 text-[#28704b]"></i><strong>Komposisi:</strong> <span id="detailComposition"></span></p>
+                <p><i class="fa-regular fa-clock mr-2 text-[#28704b]"></i><strong>Ketahanan:</strong> <span id="detailShelfLife"></span></p>
+              </div>
+
+              <div class="mt-5 flex flex-wrap items-end justify-between gap-4">
+                <div>
+                  <p class="mb-2 text-xs font-bold text-[#46564b]">Pilih Varian</p>
+                  <div id="detailVariants" class="flex flex-wrap gap-2"></div>
+                </div>
+                <div>
+                  <p class="mb-2 text-xs font-bold text-[#46564b]">Jumlah</p>
+                  <div class="flex h-9 items-center overflow-hidden rounded-full border border-[#d6dfd6]">
+                    <button id="decreaseQuantity" type="button" aria-label="Kurangi jumlah" class="h-full w-9 text-lg font-bold hover:bg-[#edf3ed]">−</button>
+                    <span id="detailQuantity" class="min-w-8 text-center text-sm font-bold">1</span>
+                    <button id="increaseQuantity" type="button" aria-label="Tambah jumlah" class="h-full w-9 text-lg font-bold hover:bg-[#edf3ed]">+</button>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="flex flex-wrap items-center justify-between gap-4 border-t border-[#e8ece6] bg-[#f1f5ef] px-5 py-4 sm:px-7">
+              <div>
+                <span class="block text-xs text-[#63746a]">Total Estimasi</span>
+                <strong id="detailTotal" class="text-lg font-black text-[#236342]"></strong>
+              </div>
+              <a id="orderProduct" href="https://wa.me/6281234567890" target="_blank" rel="noopener noreferrer" class="inline-flex h-11 items-center justify-center gap-2 rounded-full bg-[#198044] px-5 text-sm font-bold text-white transition hover:bg-[#126b38]">
+                <i class="fa-brands fa-whatsapp text-lg"></i>
+                Pesan via WhatsApp
+              </a>
+            </div>
+          </div>
+        </div>
+      </dialog>
+    </main>
+
+    <script>
+      const filterButtons = document.querySelectorAll(".category-filter");
+      const productCards = document.querySelectorAll(".product-card");
+      const productSearch = document.getElementById("productSearch");
+      const emptyState = document.getElementById("emptyState");
+      const mobileMenuButton = document.getElementById("mobileMenuButton");
+      const mobileMenu = document.getElementById("mobileMenu");
+      const mobileMenuIcon = document.getElementById("mobileMenuIcon");
+      const productDialog = document.getElementById("productDialog");
+      const detailImage = document.getElementById("detailImage");
+      const detailBadge = document.getElementById("detailBadge");
+      const detailCategory = document.getElementById("detailCategory");
+      const detailSize = document.getElementById("detailSize");
+      const detailTitle = document.getElementById("detailTitle");
+      const detailPrice = document.getElementById("detailPrice");
+      const detailDescription = document.getElementById("detailDescription");
+      const detailComposition = document.getElementById("detailComposition");
+      const detailShelfLife = document.getElementById("detailShelfLife");
+      const detailVariants = document.getElementById("detailVariants");
+      const detailQuantity = document.getElementById("detailQuantity");
+      const detailTotal = document.getElementById("detailTotal");
+      const orderProduct = document.getElementById("orderProduct");
+      let activeCategory = "all";
+      let selectedProductPrice = 0;
+      let selectedProductQuantity = 1;
+      let selectedProductVariant = "";
+
+      function formatPrice(price) {
+        return new Intl.NumberFormat("id-ID", {
+          style: "currency",
+          currency: "IDR",
+          maximumFractionDigits: 0,
+        }).format(price);
+      }
+
+      function updateProductTotal() {
+        detailQuantity.textContent = selectedProductQuantity;
+        detailTotal.textContent = formatPrice(selectedProductPrice * selectedProductQuantity);
+        const message = `Halo, saya ingin memesan ${detailTitle.textContent} (${selectedProductVariant}) sebanyak ${selectedProductQuantity}.`;
+        orderProduct.href = `https://wa.me/6281234567890?text=${encodeURIComponent(message)}`;
+      }
+
+      function showProductDetails(card) {
+        const image = card.querySelector("img");
+        const categoryLabel = card.querySelector(".p-4 > div > span");
+        const badge = card.querySelector(".relative > span");
+        const variants = card.dataset.variants.split("|");
+
+        detailImage.src = image.src;
+        detailImage.alt = image.alt;
+        detailBadge.textContent = badge.textContent;
+        detailCategory.textContent = categoryLabel.textContent;
+        detailSize.textContent = card.dataset.size;
+        detailTitle.textContent = card.dataset.name;
+        detailPrice.textContent = formatPrice(Number(card.dataset.price));
+        detailDescription.textContent = card.dataset.description;
+        detailComposition.textContent = card.dataset.composition;
+        detailShelfLife.textContent = card.dataset.shelfLife;
+        selectedProductPrice = Number(card.dataset.price);
+        selectedProductQuantity = 1;
+        selectedProductVariant = variants[0];
+        detailVariants.replaceChildren();
+
+        variants.forEach((variant, index) => {
+          const button = document.createElement("button");
+          button.type = "button";
+          button.textContent = variant;
+          button.className = index === 0
+            ? "rounded-full bg-[#176341] px-3 py-2 text-[11px] font-bold text-white"
+            : "rounded-full bg-[#eef1ec] px-3 py-2 text-[11px] font-bold text-[#39483d] transition hover:bg-[#dfe8df]";
+          button.addEventListener("click", () => {
+            selectedProductVariant = variant;
+            detailVariants.querySelectorAll("button").forEach((item) => {
+              item.className = "rounded-full bg-[#eef1ec] px-3 py-2 text-[11px] font-bold text-[#39483d] transition hover:bg-[#dfe8df]";
+            });
+            button.className = "rounded-full bg-[#176341] px-3 py-2 text-[11px] font-bold text-white";
+            updateProductTotal();
+          });
+          detailVariants.append(button);
+        });
+
+        updateProductTotal();
+        productDialog.showModal();
+      }
+
+      productCards.forEach((card) => {
+        card.addEventListener("click", () => showProductDetails(card));
+        card.addEventListener("keydown", (event) => {
+          if (event.target === card && (event.key === "Enter" || event.key === " ")) {
+            event.preventDefault();
+            showProductDetails(card);
+          }
+        });
+      });
+
+      document.getElementById("closeProductDialog").addEventListener("click", () => productDialog.close());
+      document.getElementById("decreaseQuantity").addEventListener("click", () => {
+        selectedProductQuantity = Math.max(1, selectedProductQuantity - 1);
+        updateProductTotal();
+      });
+      document.getElementById("increaseQuantity").addEventListener("click", () => {
+        selectedProductQuantity += 1;
+        updateProductTotal();
+      });
+      productDialog.addEventListener("click", (event) => {
+        if (event.target === productDialog) productDialog.close();
+      });
+
+      function filterProducts() {
+        const query = productSearch.value.toLowerCase().trim();
+        let visibleCount = 0;
+
+        productCards.forEach((card) => {
+          const matchesCategory = activeCategory === "all" || card.dataset.category === activeCategory;
+          const matchesSearch = card.dataset.name.toLowerCase().includes(query);
+          const visible = matchesCategory && matchesSearch;
+          card.classList.toggle("hidden", !visible);
+          if (visible) visibleCount += 1;
+        });
+
+        emptyState.classList.toggle("hidden", visibleCount !== 0);
+      }
+
+      filterButtons.forEach((button) => {
+        button.addEventListener("click", () => {
+          activeCategory = button.dataset.category;
+          filterButtons.forEach((item) => {
+            item.className = "category-filter rounded-md bg-[#edf3ed] px-3 py-2 text-[11px] font-bold text-[#425e52] transition hover:bg-[#dfeadf]";
+          });
+          button.className = "category-filter rounded-md bg-[#2d8057] px-3 py-2 text-[11px] font-bold text-white";
+          filterProducts();
+        });
+      });
+
+      productSearch.addEventListener("input", filterProducts);
+
+      function closeMobileMenu() {
+        mobileMenu.classList.add("hidden");
+        mobileMenuButton.setAttribute("aria-expanded", "false");
+        mobileMenuButton.setAttribute("aria-label", "Buka menu navigasi");
+        mobileMenuIcon.classList.replace("fa-xmark", "fa-bars");
+      }
+
+      mobileMenuButton.addEventListener("click", () => {
+        const isOpen = mobileMenuButton.getAttribute("aria-expanded") === "true";
+        mobileMenu.classList.toggle("hidden", isOpen);
+        mobileMenuButton.setAttribute("aria-expanded", String(!isOpen));
+        mobileMenuButton.setAttribute("aria-label", isOpen ? "Buka menu navigasi" : "Tutup menu navigasi");
+        mobileMenuIcon.classList.toggle("fa-bars", isOpen);
+        mobileMenuIcon.classList.toggle("fa-xmark", !isOpen);
+      });
+
+      mobileMenu.querySelectorAll("a").forEach((link) => {
+        link.addEventListener("click", closeMobileMenu);
+      });
+
+      document.addEventListener("keydown", (event) => {
+        if (event.key === "Escape") closeMobileMenu();
+      });
+
+      document.addEventListener("click", (event) => {
+        if (!mobileMenu.contains(event.target) && !mobileMenuButton.contains(event.target)) {
+          closeMobileMenu();
+        }
+      });
+    </script>
+    <footer class="border-t border-[#dfe4dc] bg-gradient-to-r from-[#e7f0e5] via-[#f2f6ed] to-[#e3eee2]">
+      <div class="mx-auto grid max-w-[1180px] gap-6 px-5 py-8 lg:grid-cols-[1fr_auto] lg:items-center lg:px-8">
+        <div>
+          <a href="#" aria-label="Lembur Rasa" class="inline-flex items-center gap-2">
+            <span class="flex h-8 w-8 items-center justify-center rounded-full bg-[#dff1dc] text-[#2d8057]">
+              <i class="fa-solid fa-leaf text-sm"></i>
+            </span>
+            <span class="font-serif text-[17px] font-bold text-[#173d30]">Lembur Rasa</span>
+          </a>
+
+          <address class="mt-3 text-sm leading-6 text-[#4f6359] not-italic">
+            Jl. Cihampelas No. 84, Bandung, Jawa Barat
+            <span class="mx-1 text-[#7d9388]">&bull;</span>
+            Buka Setiap Hari
+            <br />
+            08.00 - 20.00 WIB
+          </address>
+        </div>
+
+        <div class="flex flex-wrap items-center gap-6 lg:justify-end">
+          <nav aria-label="Navigasi footer" class="flex items-center gap-6 text-sm font-bold text-[#173d30]">
+            <a href="#" class="transition hover:text-[#2d8057]">Beranda</a>
+            <a href="#katalog" class="transition hover:text-[#2d8057]">Katalog Produk</a>
+          </nav>
+          <a href="https://wa.me/6281234567890" class="inline-flex h-11 items-center justify-center gap-2 rounded-full bg-[#2d8057] px-5 text-sm font-bold text-white transition hover:bg-[#246948]">
+            <i class="fa-brands fa-whatsapp text-lg"></i>
+            Hubungi via WhatsApp
+          </a>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
